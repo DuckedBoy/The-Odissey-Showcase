@@ -3,7 +3,7 @@
 <p align="center"><strong>A Greek fantasy MMORPG in development</strong><br>
 One shared voxel world &nbsp; · &nbsp; Classless heroes &nbsp; · &nbsp; A voyage home</p>
 
-<p align="center"><a href="ROADMAP.md">Explore the roadmap</a> &nbsp; · &nbsp; <a href="#development">Development status</a></p>
+<p align="center"><a href="FIELD-GUIDE.md">Your first 20 minutes</a> &nbsp; · &nbsp; <a href="ROADMAP.md">Roadmap</a> &nbsp; · &nbsp; <a href="#development">Development status</a></p>
 
 # From passenger to captain
 
@@ -15,7 +15,9 @@ The first time you sail past the lighthouse, you’re a passenger. The next time
 
 ### I &nbsp;·&nbsp; Find your party at Troy
 
-Step off the gangway into a busy port **without a fixed class**. Train in the yard, study magic or try a trade before you sail. At Troy, invite the strangers beside you into a party. One knows a path past the patrols. Another can keep you alive long enough to try it.
+Step off the gangway into a busy port **without a fixed class**. Try two weapon sets in the yard and earn your first technique from a mentor. At Troy, invite the strangers beside you into a party. When a gold edge flashes on your action bar, time the follow-up or switch sets to help a friend.
+
+[How do mastery and swapping work?](FIELD-GUIDE.md#two-sets-one-hero)
 
 ![A torch lights a cavern of blue crystals. A single amber eye opens across the water.](cyclops.svg)
 
@@ -27,7 +29,9 @@ You hear the Cyclops before you see him. Face him with your party or take compan
 
 ### III &nbsp;·&nbsp; Make a home on Ithaca
 
-Your homecoming earns **Leadership** and a private estate above your own berth. Build a cottage, train your first crew and pool supplies with neighbors to raise a shared harbor town.
+Your homecoming earns **Leadership** and a private estate above your own berth. Build a cottage and train your first crew. Then decide how to spend the evening. Bring stone for the town well or hunt for rare materials to reforge your favorite gear from Troy?
+
+[Plan your first evening on Ithaca](FIELD-GUIDE.md#one-evening-on-ithaca)
 
 ## Beyond the harbor
 
